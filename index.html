@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lisa Pancakes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #fff7ed, #fde68a);
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    }
+
+    .glow-btn {
+      background: linear-gradient(90deg, #f59e0b, #fbbf24);
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(251,191,36,0.6);
+    }
+
+    .glow-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(251,191,36,1);
+    }
+
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    .title-glow {
+      text-shadow: 0 0 12px rgba(251,191,36,0.8);
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1550317138-10000687a72b');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .overlay {
+      background: rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+
+<body class="text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center p-5 glass sticky top-0 z-50">
+    <h1 class="text-2xl font-bold title-glow text-yellow-900">🥞 Lisa Pancakes</h1>
+    <div class="space-x-4">
+      <a href="#home" class="font-semibold hover:text-yellow-700">Home</a>
+      <a href="#menu" class="font-semibold hover:text-yellow-700">Menu</a>
+      <a href="#about" class="font-semibold hover:text-yellow-700">About</a>
+      <a href="#contact" class="font-semibold hover:text-yellow-700">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero h-[90vh] flex items-center justify-center">
+    <div class="overlay absolute inset-0"></div>
+    <div class="relative text-center text-white px-5">
+      <h2 class="text-5xl font-extrabold mb-4">Lisa Pancakes</h2>
+      <p class="text-lg mb-6">Fresh. Fluffy. Made Daily in Lagos 😋</p>
+      <a href="#contact" class="glow-btn px-8 py-3 rounded-2xl font-bold">Order Now</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-16 px-5">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Menu</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="glass p-5 card-hover">
+        <img src="https://images.unsplash.com/photo-1587735243615-c03f25aaff15" class="rounded-xl mb-4" />
+        <h3 class="text-xl font-bold">Classic Pancakes</h3>
+        <p>Soft pancakes served with syrup</p>
+        <p class="font-bold mt-2">₦2,500</p>
+      </div>
+
+      <div class="glass p-5 card-hover">
+        <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52" class="rounded-xl mb-4" />
+        <h3 class="text-xl font-bold">Chocolate Pancakes</h3>
+        <p>Rich chocolate pancakes with toppings</p>
+        <p class="font-bold mt-2">₦3,000</p>
+      </div>
+
+      <div class="glass p-5 card-hover">
+        <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea" class="rounded-xl mb-4" />
+        <h3 class="text-xl font-bold">Fruit Pancakes</h3>
+        <p>Served with fresh fruits & cream</p>
+        <p class="font-bold mt-2">₦3,500</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="py-16 px-5">
+    <h2 class="text-3xl font-bold text-center mb-10">Gallery</h2>
+    <div class="grid md:grid-cols-4 gap-4">
+      <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93" class="rounded-xl" />
+      <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759" class="rounded-xl" />
+      <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445" class="rounded-xl" />
+      <img src="https://images.unsplash.com/photo-1550317138-10000687a72b" class="rounded-xl" />
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 px-5 text-center">
+    <h2 class="text-3xl font-bold mb-4">About Us</h2>
+    <p class="max-w-2xl mx-auto">Lisa Pancakes is a Lagos-based pancake brand focused on delivering premium, delicious, and visually satisfying pancakes. Every order is freshly made with high-quality ingredients and served hot.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 px-5 text-center">
+    <h2 class="text-3xl font-bold mb-6">Order / Contact</h2>
+    <p class="mb-2">📞 <a href="tel:+2348169607342" class="underline font-semibold">+234 816 960 7342</a></p>
+    <p class="mb-2">📍 Lagos, Nigeria</p>
+    <a href="https://wa.me/2348169607342" class="glow-btn px-6 py-3 rounded-xl inline-block mt-4">Order on WhatsApp</a>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="py-16 px-5 bg-yellow-100">
+    <h2 class="text-3xl font-bold text-center mb-10">Customer Reviews</h2>
+    <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="glass p-5">
+        <p>“These are literally the best pancakes I’ve had in Lagos 😭🔥”</p>
+        <h4 class="mt-3 font-bold">– Chioma A.</h4>
+      </div>
+      <div class="glass p-5">
+        <p>“Soft, sweet and always fresh. I order almost every week.”</p>
+        <h4 class="mt-3 font-bold">– Tunde K.</h4>
+      </div>
+      <div class="glass p-5">
+        <p>“Lisa Pancakes never disappoints. 10/10 every single time.”</p>
+        <h4 class="mt-3 font-bold">– Amaka O.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-5 mt-10">
+    <p>© 2026 Lisa Pancakes. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/2348169607342" target="_blank" 
+     class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:scale-110 transition">
+     💬
+  </a>
+
+</body>
+</html>
